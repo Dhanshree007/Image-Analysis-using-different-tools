@@ -61,13 +61,22 @@ Created a dedicated directory for image forensic analysis and placed the target 
 mkdir C:\Forensics_Output\Image_Analysis
 ```
 
-Copied `sample_photo.jpg` into the created directory.
+<img width="994" height="144" alt="Screenshot (929)" src="https://github.com/user-attachments/assets/549a12ff-131a-42a1-8f50-a11173c29fe2" />
+
+Copied `IndiaGate.png` into the created directory.
 
 **Purpose:** Maintaining a separate working directory helps organize evidence files and analysis outputs.
 
 ### Step 2: Extracting EXIF Metadata
 
 Opened an online EXIF metadata viewer and uploaded the target image for inspection.
+
+<img width="803" height="461" alt="Screenshot (937)" src="https://github.com/user-attachments/assets/ee3b81b5-d57a-49a8-998b-e8f8fccdc7b5" />
+<img width="800" height="553" alt="Screenshot (938)" src="https://github.com/user-attachments/assets/6ce1c866-2ce7-4587-99d9-4a08fddb7dcc" />
+<img width="800" height="549" alt="Screenshot (939)" src="https://github.com/user-attachments/assets/dd6fcdb8-1658-4a15-a0e4-5a08a917ebed" />
+<img width="800" height="545" alt="Screenshot (940)" src="https://github.com/user-attachments/assets/ac6928a9-5deb-4b68-b292-710940a9cb95" />
+<img width="790" height="506" alt="Screenshot (941)" src="https://github.com/user-attachments/assets/c8be186d-ea7d-4c88-b5e9-e668cb5b5dbf" />
+<img width="792" height="507" alt="Screenshot (942)" src="https://github.com/user-attachments/assets/343ac05f-be0f-4917-9b02-dc77563b6ec2" />
 
 Examined the available metadata fields, including:
 
@@ -88,6 +97,8 @@ Used Windows PowerShell to calculate the SHA-256 hash of the target image.
 Get-FileHash -Path "C:\Forensics_Output\Image_Analysis\sample_photo.jpg" -Algorithm SHA256
 ```
 
+<img width="781" height="291" alt="Screenshot (943)" src="https://github.com/user-attachments/assets/3ac8916a-e534-48c0-9fce-72143b23dbd6" />
+
 Alternatively, used CertUtil:
 
 ```cmd
@@ -106,9 +117,23 @@ Procedure:
 
 1. Opened the JavaInUse Online Steganography Tool in a web browser.
 2. Uploaded the sample image as the carrier file.
+
+<img width="1010" height="403" alt="Screenshot (944)" src="https://github.com/user-attachments/assets/710ab723-a417-43cd-ac29-86d782ebdd2b" />
+
 3. Entered a test message into the data embedding field.
+
+<img width="1010" height="406" alt="Screenshot (945)" src="https://github.com/user-attachments/assets/11a04ccd-1a47-487a-bdbc-9d6015678c48" />
+
 4. Generated the resulting image containing the test payload.
+
+<img width="1002" height="338" alt="Screenshot (946)" src="https://github.com/user-attachments/assets/b03c2e24-cf63-4bf4-9197-e7d086019efe" />
+
 5. Used the extraction functionality to retrieve the embedded message.
+
+<img width="1166" height="555" alt="Screenshot (947)" src="https://github.com/user-attachments/assets/b916c3fa-0105-4fa3-b057-f3e5079c2808" />
+<img width="1161" height="437" alt="Screenshot (948)" src="https://github.com/user-attachments/assets/94d588ae-7dd2-4e02-b04d-4a9f06073ba2" />
+<img width="1195" height="462" alt="Screenshot (949)" src="https://github.com/user-attachments/assets/dd9edb59-cf0c-4fb2-8510-c35c0b417573" />
+
 6. Compared the extracted output with the original test message.
 
 **Purpose:** This practical demonstrates how information can be concealed within image files using steganographic techniques.
